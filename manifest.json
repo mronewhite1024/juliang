@@ -1,0 +1,38 @@
+{
+  "id": "juliang",
+  "name": "巨量影视",
+  "version": "1.0.0",
+  "description": "巨量影视站源模块，支持分类、目录、搜索、详情与播放解析。",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "capabilities": [
+    "search"
+  ],
+  "hosts": [
+    "api.juliang.live",
+    "juliang.app",
+    "empimage.slcache.com",
+    "*.slcache.com",
+    "image.tmdb.org",
+    "mtzy2.com",
+    "jimaoys84.com",
+    "jimaoys86.com",
+    "jimaoys88.com",
+    "jimaoys90.com",
+    "jimaoys91.com",
+    "jimaoys92.com",
+    "jimaoys94.com",
+    "jimaoys95.com",
+    "jimaoys96.com",
+    "jimaoys97.com",
+    "jimaoys98.com",
+    "jimaoys99.com",
+    "lzv34.com",
+    "v.fengbao14.com",
+    "baofeng12.com",
+    "*.maowushi.com",
+    "*.bfvvs.com"
+  ],
+  "baseUrl": "https://juliang.app"
+}
